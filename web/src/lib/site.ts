@@ -23,7 +23,7 @@ export const SECTIONS = [
     title: "AHP",
     kicker: "01 — AHP",
     line: "A decision made by science.",
-    sub: "A laptop, a hire, a vendor. The calls that cost real money. You leave with one winner, and a reason strong enough to show anyone who asks.",
+    sub: "A laptop, a hire, a vendor. The decision process of the smartest, wealthiest companies in the world, and a reason strong enough to show anyone who asks.",
   },
   {
     id: "lie",
